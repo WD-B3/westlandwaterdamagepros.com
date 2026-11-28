@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://westlandwaterdamagepros.com/sitemap.xml
